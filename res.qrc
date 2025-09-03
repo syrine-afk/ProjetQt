@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/new/prefix1">
+        <file>2ae6577d-8dc2-4143-9056-9687c8e9f145.jpeg</file>
+    </qresource>
+</RCC>
